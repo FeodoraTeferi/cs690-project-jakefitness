@@ -35,8 +35,8 @@ while (true)
             .Title("Select an option:")
             .PageSize(10)
             .AddChoices(new[] {
-                "Add Exercises (F1)", "Delete Exercises (F1)", "View Full Library (F2)", 
-                "Assign Exercises to Day (F3)", "View Today's Routine (F4)", "Exit"
+                "Add Exercises", "Delete Exercises", "View Full Library", 
+                "Assign Exercises to Day", "View Today's Routine", "Exit"
             }));
 
     // F1: Add Exercises
