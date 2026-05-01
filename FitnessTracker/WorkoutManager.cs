@@ -21,10 +21,3 @@ public class WorkoutManager
         return pool.OrderBy(x => Guid.NewGuid()).Take(count).ToList();
     }
 }
-
-public class Exercise
-{
-    public string Name { get; set; } = "";
-    public string Category { get; set; } = "";
-    public bool IsCompleted { get; set; } = false;
-}
