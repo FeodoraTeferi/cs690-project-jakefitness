@@ -11,7 +11,7 @@ public class WorkoutManager
         if (exercise != null) exercise.IsCompleted = true;
     }
 
-    // FR7 & FR8: Generate Random Workout with optional Category Filter
+    // FR7 & FR8: Generate random workout with optional category filter
     public List<Exercise> GetRandomWorkout(int count, string? category = null)
     {
         var pool = string.IsNullOrEmpty(category) 
