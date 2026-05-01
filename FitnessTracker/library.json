@@ -1,1 +1,56 @@
-[{"Name":"bench press","Category":"strength","Description":"chest day"},{"Name":"squats","Category":"strength","Description":"leg day"},{"Name":"rdl","Category":"strength","Description":"leg day"},{"Name":"bulgarians","Category":"strength","Description":"leg day"},{"Name":"split squats","Category":"strength","Description":"leg day"},{"Name":"lunges","Category":"strength","Description":"leg day"},{"Name":"push ups","Category":"strength","Description":"upper body"},{"Name":"pull up","Category":"strength","Description":"upper body"}]
+[
+  {
+    "Name": "bench press",
+    "Category": "strength",
+    "Description": "chest day",
+    "IsCompleted": false
+  },
+  {
+    "Name": "squats",
+    "Category": "strength",
+    "Description": "leg day",
+    "IsCompleted": false
+  },
+  {
+    "Name": "rdl",
+    "Category": "strength",
+    "Description": "leg day",
+    "IsCompleted": false
+  },
+  {
+    "Name": "bulgarians",
+    "Category": "strength",
+    "Description": "leg day",
+    "IsCompleted": false
+  },
+  {
+    "Name": "split squats",
+    "Category": "strength",
+    "Description": "leg day",
+    "IsCompleted": false
+  },
+  {
+    "Name": "lunges",
+    "Category": "strength",
+    "Description": "leg day",
+    "IsCompleted": false
+  },
+  {
+    "Name": "push ups",
+    "Category": "strength",
+    "Description": "upper body",
+    "IsCompleted": false
+  },
+  {
+    "Name": "pull up",
+    "Category": "strength",
+    "Description": "upper body",
+    "IsCompleted": false
+  },
+  {
+    "Name": "plank",
+    "Category": "strength",
+    "Description": "abs",
+    "IsCompleted": false
+  }
+]
